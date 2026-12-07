@@ -1,0 +1,435 @@
+# Decap CMS configuration. Replace OWNER/REPO and set up auth as described in docs/CONTENT.md.
+# Generated without YAML anchors for maximum CMS compatibility.
+backend:
+  name: github
+  repo: OWNER/REPO
+  branch: main
+locale: ru
+media_folder: public/media/uploads
+public_folder: /media/uploads
+publish_mode: simple
+collections:
+- name: products
+  label: Каталог — товары
+  label_singular: Товар
+  folder: content/products
+  extension: json
+  format: json
+  create: true
+  slug: '{{fields.slug}}'
+  identifier_field: slug
+  summary: '{{name.ru}} — {{category}}'
+  sortable_fields:
+  - order
+  - slug
+  fields:
+  - label: Slug (латиницей, для адреса страницы)
+    name: slug
+    widget: string
+    pattern:
+    - ^[a-z0-9-]+$
+    - только a-z, 0-9 и дефис
+  - label: ID
+    name: id
+    widget: string
+    hint: Можно совпадать со slug
+  - label: Артикул (SKU)
+    name: sku
+    widget: string
+    required: false
+  - label: Порядок
+    name: order
+    widget: number
+    value_type: int
+    default: 100
+  - label: Опубликован
+    name: published
+    widget: boolean
+    default: true
+  - label: Категория
+    name: category
+    widget: select
+    options:
+    - diaries
+    - business-sets
+    - awards
+    - national
+    - apparel
+    - gift-sets
+    - stationery
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Название
+    name: name
+  - label: Описание
+    name: description
+    widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: text
+    - label: Қазақша
+      name: kk
+      widget: text
+  - label: Фотографии
+    name: images
+    widget: list
+    field:
+      label: Фото
+      name: image
+      widget: image
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Материал
+    name: materials
+    required: false
+  - label: Размеры
+    name: dimensions
+    widget: string
+    required: false
+  - label: Цвета
+    name: colors
+    widget: list
+    required: false
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+  - label: Нанесение
+    name: branding
+    widget: select
+    multiple: true
+    required: false
+    options:
+    - embossing
+    - embroidery
+    - print
+  - label: Поводы
+    name: occasions
+    widget: select
+    multiple: true
+    required: false
+    options:
+    - new-year
+    - nauryz
+    - events
+    - employees
+    - partners
+    - conferences
+    - pro-holidays
+    - welcome
+    - vip
+    - awards
+  - label: Минимальный тираж
+    name: moq
+    widget: number
+    value_type: int
+    required: false
+  - label: Цена, ₸ (пусто = «Цена по запросу»)
+    name: price
+    widget: number
+    value_type: int
+    required: false
+  - label: Цена «от»
+    name: priceFrom
+    widget: boolean
+    default: false
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Наличие
+    name: availability
+    required: false
+  - label: SEO
+    name: seo
+    widget: object
+    required: false
+    fields:
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Title
+      name: title
+      required: false
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Description
+      name: description
+      required: false
+- name: portfolio
+  label: Портфолио
+  label_singular: Проект
+  folder: content/portfolio
+  extension: json
+  format: json
+  create: true
+  slug: '{{fields.slug}}'
+  identifier_field: slug
+  summary: '{{title.ru}}'
+  fields:
+  - label: Slug
+    name: slug
+    widget: string
+    pattern:
+    - ^[a-z0-9-]+$
+    - только a-z, 0-9 и дефис
+  - label: Порядок
+    name: order
+    widget: number
+    value_type: int
+    default: 100
+  - label: Опубликован
+    name: published
+    widget: boolean
+    default: true
+  - label: Тип
+    name: type
+    widget: select
+    options:
+    - gifts
+    - merch
+    - outdoor
+    - print
+    - custom
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Название
+    name: title
+  - label: Клиент
+    name: client
+    widget: string
+    required: false
+  - label: Клиент разрешил публикацию названия
+    name: clientPublicationApproved
+    widget: boolean
+    default: false
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Задача клиента
+    name: task
+    required: false
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Решение
+    name: solution
+    required: false
+  - widget: object
+    fields:
+    - label: Русский
+      name: ru
+      widget: string
+    - label: Қазақша
+      name: kk
+      widget: string
+    label: Краткое описание
+    name: summary
+  - label: Нанесение
+    name: technologies
+    widget: select
+    multiple: true
+    required: false
+    options:
+    - embossing
+    - embroidery
+    - print
+  - label: Фотографии
+    name: images
+    widget: list
+    field:
+      label: Фото
+      name: image
+      widget: image
+  - label: Это концепт (не выполненный заказ)
+    name: isConcept
+    widget: boolean
+    default: false
+- name: settings
+  label: Настройки
+  files:
+  - name: company
+    label: Компания и контакты
+    file: content/settings/company.json
+    format: json
+    fields:
+    - label: Название
+      name: name
+      widget: string
+    - label: Юр. название
+      name: legalName
+      widget: string
+      required: false
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Слоган
+      name: tagline
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Город
+      name: city
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Регион
+      name: region
+    - label: Страна (код)
+      name: country
+      widget: string
+      default: KZ
+    - label: Лет на рынке
+      name: yearsOnMarket
+      widget: number
+      required: false
+    - label: Телефоны (+7 ...)
+      name: phones
+      widget: list
+      required: false
+    - label: WhatsApp (+7 ...)
+      name: whatsapp
+      widget: string
+      required: false
+    - label: E-mail
+      name: email
+      widget: string
+      required: false
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Адрес
+      name: address
+      required: false
+    - label: Координаты
+      name: geo
+      widget: object
+      required: false
+      fields:
+      - label: Широта
+        name: lat
+        widget: number
+        value_type: float
+      - label: Долгота
+        name: lng
+        widget: number
+        value_type: float
+    - widget: object
+      fields:
+      - label: Русский
+        name: ru
+        widget: string
+      - label: Қазақша
+        name: kk
+        widget: string
+      label: Часы работы
+      name: openingHours
+      required: false
+    - label: Instagram (без @)
+      name: instagram
+      widget: string
+    - label: Адрес сайта
+      name: siteUrl
+      widget: string
+      required: false
+  - name: outdoor
+    label: Наружная реклама — услуги
+    file: content/settings/outdoor-services.json
+    format: json
+    fields:
+    - label: Услуги
+      name: services
+      widget: list
+      fields:
+      - label: ID
+        name: id
+        widget: string
+      - label: Подтверждено (показывать на сайте)
+        name: confirmed
+        widget: boolean
+        default: false
+      - widget: object
+        fields:
+        - label: Русский
+          name: ru
+          widget: string
+        - label: Қазақша
+          name: kk
+          widget: string
+        label: Название
+        name: title
+      - label: Фото
+        name: images
+        widget: list
+        required: false
+        field:
+          label: Фото
+          name: image
+          widget: image
