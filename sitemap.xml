@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>http://localhost:3000/ru/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/" />
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/corporate-gifts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/corporate-gifts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/corporate-gifts/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/corporate-gifts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/corporate-gifts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/corporate-gifts/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/branded/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/branded/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/branded/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/branded/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/branded/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/branded/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/outdoor/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/outdoor/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/outdoor/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/outdoor/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/outdoor/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/outdoor/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/about/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/about/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/about/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/about/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/contacts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/contacts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/contacts/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/contacts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/contacts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/contacts/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-corporate-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-corporate-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-corporate-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-corporate-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-corporate-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-corporate-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-classic-navy/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-classic-navy/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-classic-navy/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-classic-navy/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-classic-navy/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-classic-navy/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-2027/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-2027/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-2027/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-2027/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-2027/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-2027/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-croc-brown/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-croc-brown/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-croc-brown/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-croc-brown/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-croc-brown/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-croc-brown/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-croc-set/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-croc-set/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-croc-set/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-croc-set/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-croc-set/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-croc-set/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/set-diary-desk/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/set-diary-desk/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/set-diary-desk/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/set-diary-desk/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/set-diary-desk/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/set-diary-desk/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/set-diary-blue/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/set-diary-blue/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/set-diary-blue/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/set-diary-blue/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/set-diary-blue/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/set-diary-blue/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/diary-al-farabi/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-al-farabi/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-al-farabi/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/diary-al-farabi/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/diary-al-farabi/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/diary-al-farabi/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/book-ornament-white/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/book-ornament-white/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/book-ornament-white/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/book-ornament-white/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/book-ornament-white/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/book-ornament-white/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/horse-shot-set/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/horse-shot-set/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/horse-shot-set/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/horse-shot-set/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/horse-shot-set/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/horse-shot-set/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/cups-set-case/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/cups-set-case/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/cups-set-case/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/cups-set-case/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/cups-set-case/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/cups-set-case/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/glasses-velvet-box/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/glasses-velvet-box/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/glasses-velvet-box/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/glasses-velvet-box/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/glasses-velvet-box/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/glasses-velvet-box/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/goblets-ornament/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/goblets-ornament/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/goblets-ornament/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/goblets-ornament/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/goblets-ornament/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/goblets-ornament/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/clock-horseman/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/clock-horseman/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/clock-horseman/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/clock-horseman/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/clock-horseman/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/clock-horseman/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/plate-astana/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/plate-astana/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/plate-astana/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/plate-astana/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/plate-astana/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/plate-astana/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/keychains-ethnic/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/keychains-ethnic/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/keychains-ethnic/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/keychains-ethnic/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/keychains-ethnic/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/keychains-ethnic/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/awards-crystal-figures/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/awards-crystal-figures/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/awards-crystal-figures/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/awards-crystal-figures/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/awards-crystal-figures/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/awards-crystal-figures/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/awards-gold-star/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/awards-gold-star/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/awards-gold-star/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/awards-gold-star/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/awards-gold-star/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/awards-gold-star/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/award-crystal-diamond/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/award-crystal-diamond/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/award-crystal-diamond/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/award-crystal-diamond/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/award-crystal-diamond/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/award-crystal-diamond/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/plaque-city-emblem/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/plaque-city-emblem/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/plaque-city-emblem/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/plaque-city-emblem/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/plaque-city-emblem/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/plaque-city-emblem/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/suit-hoodie-pants/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/suit-hoodie-pants/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/suit-hoodie-pants/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/suit-hoodie-pants/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/suit-hoodie-pants/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/suit-hoodie-pants/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/fleece-zip/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/fleece-zip/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/fleece-zip/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/fleece-zip/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/fleece-zip/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/fleece-zip/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/caps-embroidered/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/caps-embroidered/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/caps-embroidered/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/caps-embroidered/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/caps-embroidered/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/caps-embroidered/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/workwear-shirts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/workwear-shirts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/workwear-shirts/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/workwear-shirts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/workwear-shirts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/workwear-shirts/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/apron-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/apron-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/apron-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/apron-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/apron-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/apron-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/ny-set-red/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-set-red/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-set-red/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/ny-set-red/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-set-red/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-set-red/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/ny-set-bag/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-set-bag/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-set-bag/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/ny-set-bag/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-set-bag/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-set-bag/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/ny-box-sparkling/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-box-sparkling/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-box-sparkling/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/ny-box-sparkling/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-box-sparkling/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-box-sparkling/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/ny-box-tangerines/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-box-tangerines/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-box-tangerines/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/ny-box-tangerines/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-box-tangerines/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-box-tangerines/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/ny-tin-mug/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-tin-mug/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-tin-mug/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/ny-tin-mug/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/ny-tin-mug/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/ny-tin-mug/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/pens-print/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/pens-print/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/pens-print/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/pens-print/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/pens-print/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/pens-print/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/calendars-quarterly/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/calendars-quarterly/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/calendars-quarterly/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/calendars-quarterly/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/calendars-quarterly/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/calendars-quarterly/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/catalog/watches-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/watches-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/watches-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/catalog/watches-logo/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/catalog/watches-logo/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/catalog/watches-logo/" />
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/corporate-diaries-embossing/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/corporate-diaries-embossing/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/corporate-diaries-embossing/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/corporate-diaries-embossing/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/corporate-diaries-embossing/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/corporate-diaries-embossing/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/uniform-caps-shirts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/uniform-caps-shirts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/uniform-caps-shirts/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/uniform-caps-shirts/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/uniform-caps-shirts/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/uniform-caps-shirts/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/polo-caps-transport/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/polo-caps-transport/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/polo-caps-transport/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/polo-caps-transport/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/polo-caps-transport/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/polo-caps-transport/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/caps-polo-emblem/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/caps-polo-emblem/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/caps-polo-emblem/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/caps-polo-emblem/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/caps-polo-emblem/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/caps-polo-emblem/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/pens-print-run/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/pens-print-run/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/pens-print-run/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/pens-print-run/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/pens-print-run/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/pens-print-run/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/quarterly-calendars/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/quarterly-calendars/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/quarterly-calendars/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/quarterly-calendars/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/quarterly-calendars/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/quarterly-calendars/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/award-statuettes/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/award-statuettes/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/award-statuettes/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/award-statuettes/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/award-statuettes/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/award-statuettes/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/ru/portfolio/city-emblem-souvenirs/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/city-emblem-souvenirs/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/city-emblem-souvenirs/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>http://localhost:3000/kk/portfolio/city-emblem-souvenirs/</loc>
+<xhtml:link rel="alternate" hreflang="ru-KZ" href="http://localhost:3000/ru/portfolio/city-emblem-souvenirs/" />
+<xhtml:link rel="alternate" hreflang="kk-KZ" href="http://localhost:3000/kk/portfolio/city-emblem-souvenirs/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+</urlset>
