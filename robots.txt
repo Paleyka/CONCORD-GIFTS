@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /ru/request/
 Disallow: /kk/request/
 
-Sitemap: http://localhost:3000/sitemap.xml
+Sitemap: https://paleyka.github.io/CONCORD-GIFTS/sitemap.xml
